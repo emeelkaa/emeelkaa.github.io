@@ -9,5 +9,5 @@ children:
     permalink: /assets/pdf/resume.pdf
   - title: divider
   - title: academic CV
-    permalink: /cv/
+    permalink: /assets/pdf/cv.pdf
 ---
