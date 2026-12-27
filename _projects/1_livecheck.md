@@ -9,11 +9,11 @@ category: machine learning
 
 **One selfie in, one decision out.** An OpenCV quality gate, a CNN that tells real faces from presentation attacks (prints, screens, masks), and face matching against a reference photo, served as a containerized FastAPI service on ONNX Runtime.
 
-<a href="https://github.com/emeelkaa/livecheck" class="btn btn-sm z-depth-0" role="button">Code on GitHub</a>
+<a href="https://github.com/emeelkaa/livecheck" class="btn btn-outline-primary" role="button">Code on GitHub</a>
 
 #### Results
 
-| | |
+| Metric | Result |
 |---|---|
 | Liveness (MobileNetV3, test set) | ACER 0.94% (APCER 0.83%, BPCER 1.06%) |
 | Worst attack type | tablet replay, APCER 3.33% |

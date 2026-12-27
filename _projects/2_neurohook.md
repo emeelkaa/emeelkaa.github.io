@@ -9,8 +9,8 @@ category: machine learning
 
 **Predicted brain responses as a signal for video engagement.** NeuroHook tests whether Meta's TRIBE v2, a model that predicts human fMRI responses to video, carries information about how well a short video holds attention, and turns the result into a scoring API, a public demo and an MCP server for AI agents.
 
-<a href="https://github.com/emeelkaa/neurohook" class="btn btn-sm z-depth-0" role="button">Code on GitHub</a>
-<a href="https://huggingface.co/spaces/emeelkaa/neurohook" class="btn btn-sm z-depth-0" role="button">Try the demo</a>
+<a href="https://github.com/emeelkaa/neurohook" class="btn btn-outline-primary" role="button">Code on GitHub</a>
+<a href="https://huggingface.co/spaces/emeelkaa/neurohook" class="btn btn-outline-primary" role="button">Try the demo</a>
 
 #### Results
 
