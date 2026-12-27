@@ -32,4 +32,4 @@ Mean ± SD over 20 repeats of 5-fold cross-validation. The gain from brain featu
 - **Statistics:** repeated cross-validation, a shuffled-label baseline and a permutation test.
 - **Product:** a Gradio scoring API with per-second weak spots, a Hugging Face Space (content-only mode) and a TypeScript MCP server that lets an AI agent score a video and suggest edits.
 
-**Stack:** PyTorch · TRIBE v2 · OpenCLIP · scikit-learn · Gradio · Hugging Face Spaces · TypeScript (MCP)
+**Stack:** PyTorch · scikit-learn · Gradio · Hugging Face Spaces · TypeScript (MCP)
