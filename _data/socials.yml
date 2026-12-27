@@ -1,7 +1,7 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/pdf/resume.pdf # main-page icon opens the resume; the academic CV is on /cv/
+cv_pdf: /assets/pdf/resume.pdf # main-page icon opens the resume; /cv/ links both PDFs
 email: emeelkaaa@gmail.com # your email address
 linkedin_username: emeelkaa
 scholar_userid: FuvmPj0AAAAJ&hl # your Google Scholar ID
