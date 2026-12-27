@@ -1,16 +1,16 @@
 cv:
-  name: 
-  label: 
-  email: 
-  location: 
+  name:
+  label:
+  email:
+  location:
   image: ""
   summary:
   social_networks:
   address:
-    street: 
-    city: 
+    street:
+    city:
     region:
-    postalCode: 
+    postalCode:
     countryCode:
   sections:
     Education:

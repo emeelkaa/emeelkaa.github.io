@@ -16,12 +16,12 @@ category: machine learning
 
 On 200 Snapchat Spotlight videos, TRIBE v2's predicted brain response adds significant predictive signal beyond content features:
 
-| Model | Spearman ρ with ECR |
-|---|---|
-| Content (CLIP + simple features) | 0.327 ± 0.042 |
-| Brain only | 0.195 ± 0.026 |
-| **Content + brain** | **0.387 ± 0.031** |
-| Chance (shuffled labels) | −0.032 ± 0.080 |
+| Model                            | Spearman ρ with ECR |
+| -------------------------------- | ------------------- |
+| Content (CLIP + simple features) | 0.327 ± 0.042       |
+| Brain only                       | 0.195 ± 0.026       |
+| **Content + brain**              | **0.387 ± 0.031**   |
+| Chance (shuffled labels)         | −0.032 ± 0.080      |
 
 Mean ± SD over 20 repeats of 5-fold cross-validation. The gain from brain features beat all 30 shuffled-feature controls (permutation p = 0.032).
 
