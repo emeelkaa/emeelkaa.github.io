@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://ai.pusan.ac.kr/ai/index.do'>Graduate School of AI, Pusan National University</a>
+subtitle: <a href='https://www.pusan.ac.kr/eng/Main.do'>Graduate School of AI, Pusan National University</a>
 
 profile:
   align: right
@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello! My name is Emil. I am currently a second-year M.S. candidate in the [IC&ML Lab](https://jkgahm.github.io/), Graduate School of AI, Pusan National University. Before starting my graduate studies, I obtained my B.S. in Computer Science and Engineering at Pusan National University.
+Hello! My name is Emil. I am currently a second-year M.S. candidate in the Graduate School of AI, Pusan National University. Before starting my graduate studies, I obtained my B.S. in Computer Science and Engineering at Pusan National University.
 
 I spend most of my time exploring biosignals, multimodal representation learning, and medical image analysis — usually with too many tabs open and a GPU running somewhere.
 
