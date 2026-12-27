@@ -7,6 +7,14 @@ importance: 2
 category: machine learning
 ---
 
+<style>
+  a.btn-outline-primary:hover,
+  a.btn-outline-primary:focus {
+    color: var(--global-hover-text-color);
+    text-decoration: none;
+  }
+</style>
+
 **Predicted brain responses as a signal for video engagement.** NeuroHook tests whether Meta's TRIBE v2, a model that predicts human fMRI responses to video, carries information about how well a short video holds attention, and turns the result into a scoring API, a public demo and an MCP server for AI agents.
 
 <a href="https://github.com/emeelkaa/neurohook" class="btn btn-outline-primary" role="button">Code on GitHub</a>

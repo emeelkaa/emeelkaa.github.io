@@ -7,6 +7,14 @@ importance: 1
 category: machine learning
 ---
 
+<style>
+  a.btn-outline-primary:hover,
+  a.btn-outline-primary:focus {
+    color: var(--global-hover-text-color);
+    text-decoration: none;
+  }
+</style>
+
 **One selfie in, one decision out.** An OpenCV quality gate, a CNN that tells real faces from presentation attacks (prints, screens, masks), and face matching against a reference photo, served as a containerized FastAPI service on ONNX Runtime.
 
 <a href="https://github.com/emeelkaa/livecheck" class="btn btn-outline-primary" role="button">Code on GitHub</a>
